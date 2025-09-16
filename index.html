@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huzaifa | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">Huzaifa<span class="glow-red">.</span></div>
+      <nav id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#hire">Hire</a>
+        <a href="#contact">Contact</a>
+        <div class="button-container">
+  <button class="glow-btn big-btn"><a href="#signup">Signup</a></button>
+  <button class="glow-btn big-btn"><a href="#login">Login</a></button>
+</div>
+
+      </nav>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="intro fade-in">
+    <h1>Hi, I'm <span class="glow-red">Huzaifa</span></h1>
+    <h3 class="typewriter">Creative <span class="glow-red">Web Developer</span></h3>
+    <p>I craft modern, responsive websites with elegant designs & smooth animations.<br>
+       Let's build something <span class="glow-red">amazing</span> together!</p>
+    <button class="glow-btn"><a href="#hire">Hire Me</a></button>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="content-section fade-in">
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="card slide-up"><h3>Web Development</h3><p>Modern, responsive sites built with HTML, CSS, and JS.</p></div>
+      <div class="card slide-up"><h3>UI/UX Design</h3><p>User-friendly, professional, and attractive interfaces.</p></div>
+      <div class="card slide-up"><h3>SEO Optimization</h3><p>Boost your visibility with SEO-friendly code.</p></div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="content-section fade-in">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li class="slide-up">HTML5 & CSS3</li>
+      <li class="slide-up">JavaScript (ES6+)</li>
+      <li class="slide-up">Responsive Design</li>
+      <li class="slide-up">UI/UX Principles</li>
+      <li class="slide-up">SEO Basics</li>
+      <li class="slide-up">Git & GitHub</li>
+    </ul>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="content-section fade-in">
+    <h2>Education</h2>
+    <div class="timeline">
+      <div class="timeline-item slide-up"><h3>expert in Computer Science</h3><p>2023 – Present</p><span>gov degree college</span></div>
+      <div class="timeline-item slide-up"><h3>Matriculation</h3><p>2024 – 2025</p><span>St paul high school</span></div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="content-section fade-in">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="timeline-item slide-up"><h3>Freelance Web Developer</h3><p>2024 – Present</p><span>Projects on Fiverr/Upwork</span></div>
+      <div class="timeline-item slide-up"><h3>Internship</h3><p>2024 – 2025</p><span>Business websites development</span></div>
+    </div>
+  </section>
+
+  <!-- Hire -->
+  <section id="hire" class="form-section fade-in">
+    <h2>Hire Me</h2>
+    <form>
+      <label>Your Name</label><input type="text" required>
+      <label>Email Address</label><input type="email" required>
+      <label>Project Type</label><input type="text" required>
+      <label>Budget (PKR)</label><input type="number" required>
+      <label>Message</label><textarea rows="4" required></textarea>
+      <button type="submit" class="glow-btn">Send Request</button>
+    </form>
+  </section>
+
+  <!-- Signup -->
+  <section id="signup" class="form-section fade-in">
+    <h2>Signup</h2>
+    <form>
+      <label>Full Name</label><input type="text" required>
+      <label>Email</label><input type="email" required>
+      <label>Password</label><input type="password" required>
+      <button type="submit" class="glow-btn">Create Account</button>
+    </form>
+  </section>
+
+  <!-- Login -->
+  <section id="login" class="form-section fade-in">
+    <h2>Login</h2>
+    <form>
+      <label>Email</label><input type="email" required>
+      <label>Password</label><input type="password" required>
+      <button type="submit" class="glow-btn">Login</button>
+    </form>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="form-section fade-in">
+    <h2>Contact Me</h2>
+    <form>
+      <label>Your Name</label><input type="text" required>
+      <label>Email</label><input type="email" required>
+      <label>Message</label><textarea rows="4" required></textarea>
+      <button type="submit" class="glow-btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Script -->
+  <script>
+    // Mobile menu
+   
+    const navLinks = document.getElementById("nav-links");
+    hamburger.addEventListener("click", () => {
+      navLinks.classList.toggle("show");
+    });
+
+    // Scroll animations
+    const faders = document.querySelectorAll('.fade-in, .slide-up');
+    const appearOnScroll = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('appear');
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0.2 });
+    faders.forEach(fader => appearOnScroll.observe(fader));
+  
+  </script>
+</body>
+</html>
